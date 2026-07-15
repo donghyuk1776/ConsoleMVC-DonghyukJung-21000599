@@ -1,0 +1,14 @@
+[
+  {
+    "book_id": 1,
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "available": true
+  },
+  {
+    "book_id": 2,
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt",
+    "available": true
+  }
+]
